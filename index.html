@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits & Légumes de Saison</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌱 Fruits & Légumes de Saison 🥕</h1>
+            <p class="subtitle">Découvrez ce que la nature vous offre chaque mois</p>
+        </header>
+
+        <div class="date-selector">
+            <label for="dateInput">Choisissez une date :</label>
+            <input type="date" id="dateInput" class="date-input">
+        </div>
+
+        <div class="current-month" id="currentMonth"></div>
+
+        <div class="results-container">
+            <div class="category-section">
+                <h2 class="category-title fruits">🍎 Fruits</h2>
+                <div id="fruitsList" class="items-grid"></div>
+            </div>
+
+            <div class="category-section">
+                <h2 class="category-title vegetables">🥬 Légumes</h2>
+                <div id="vegetablesList" class="items-grid"></div>
+            </div>
+
+            <div class="category-section">
+                <h2 class="category-title cereals">🌾 Céréales</h2>
+                <div id="cerealsList" class="items-grid"></div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Mangez de saison, c'est bon pour vous et pour la planète ! 🌍</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
